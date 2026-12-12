@@ -75,11 +75,13 @@ p4b <- ggplot(ev, aes(t, index, colour = name)) +
                   segment.size = 0.2, show.legend = FALSE) +
   scale_x_continuous(limits = c(-10, 33), breaks = seq(-10, 25, 5)) +
   scale_colour_brewer(palette = "Dark2") +
-  labs(title = paste0("Fifteen years after doubling, income per head was up ", round(hi$index - 100),
-                      "% in ", hi$name, " but only ", round(lo$index - 100), "% in ", lo$name),
-       x = "Years from doubling year (t = 0: first year GDP per capita reached twice its 1950 value)",
-       y = "GDP per capita index (t = 0 equals 100)",
-       caption = "Source: Maddison Project Database 2023. Each line ends at t = +25 or in 2022, whichever comes first.") +
+  labs(title = str_wrap(
+    paste0("Fifteen years after doubling, income per head was up ", round(hi$index - 100),
+           "% in ", hi$name, " but only ", round(lo$index - 100), "% in ", lo$name),
+    width = 70),
+    x = "Years from doubling year (t = 0: first year GDP per capita reached twice its 1950 value)",
+    y = "GDP per capita index (t = 0 equals 100)",
+    caption = "Source: Maddison Project Database 2023. Each line ends at t = +25 or in 2022, whichever comes first.") +
   th
 p4b
 ggsave("figures/fig4b_event_time.svg", p4b, width = 9, height = 6)
@@ -105,12 +107,14 @@ p4c <- ggplot(sig, aes(year, sd, colour = group)) +
   scale_x_continuous(limits = c(1950, 2045), breaks = seq(1950, 2020, 10)) +
   scale_colour_manual(values = c("My six countries" = "firebrick", "All 141 countries" = "grey40")) +
   expand_limits(y = 0) +
-  labs(title = paste0("My six countries ended less spread out than in 1950 (SD ",
-                      sprintf("%.2f", sd6_50), " to ", sprintf("%.2f", sd6_22),
-                      ") while the world became more spread out (",
-                      sprintf("%.2f", sdw_50), " to ", sprintf("%.2f", sdw_22), ")"),
-       x = NULL, y = "Standard deviation of log GDP per capita",
-       caption = "Source: Maddison Project Database 2023. Sample standard deviation (R's sd, n - 1) across countries in each year.") +
+  labs(title = str_wrap(
+    paste0("My six countries ended less spread out than in 1950 (SD ",
+           sprintf("%.2f", sd6_50), " to ", sprintf("%.2f", sd6_22),
+           ") while the world became more spread out (",
+           sprintf("%.2f", sdw_50), " to ", sprintf("%.2f", sdw_22), ")"),
+    width = 80),
+    x = NULL, y = "Standard deviation of log GDP per capita",
+    caption = "Source: Maddison Project Database 2023. Sample standard deviation (R's sd, n - 1) across countries in each year.") +
   th
 p4c
 ggsave("figures/fig4c_sigma_convergence.svg", p4c, width = 9, height = 5.5)
