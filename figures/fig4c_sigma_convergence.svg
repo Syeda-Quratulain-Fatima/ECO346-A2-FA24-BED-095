@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='648.00pt' height='396.00pt' viewBox='0 0 648.00 396.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MC4wMHwzOTYuMDA='>
+    <rect x='0.00' y='0.00' width='648.00' height='396.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzOTYuMDA=)'>
+<rect x='-0.000000000000064' y='0.000000000000057' width='648.00' height='396.00' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMzUuNTZ8NjQyLjUyfDIyLjA4fDM2NC41NA=='>
+    <rect x='35.56' y='22.08' width='606.96' height='342.47' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMzUuNTZ8NjQyLjUyfDIyLjA4fDM2NC41NA==)'>
+<polyline points='35.56,348.98 642.52,348.98 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='35.56,230.35 642.52,230.35 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='35.56,111.73 642.52,111.73 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='63.15,364.54 63.15,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='121.24,364.54 121.24,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='179.32,364.54 179.32,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='237.40,364.54 237.40,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='295.48,364.54 295.48,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='353.56,364.54 353.56,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='411.64,364.54 411.64,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='469.73,364.54 469.73,22.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='63.15,126.53 68.96,127.29 74.77,127.47 80.58,126.43 86.39,124.80 92.19,123.50 98.00,123.68 103.81,122.76 109.62,123.47 115.43,122.91 121.24,122.35 127.04,120.33 132.85,121.05 138.66,120.45 144.47,119.24 150.28,118.30 156.08,116.44 161.89,115.70 167.70,113.12 173.51,111.40 179.32,110.09 185.13,107.65 190.93,103.88 196.74,101.77 202.55,102.70 208.36,102.96 214.17,100.95 219.97,101.03 225.78,100.69 231.59,96.62 237.40,95.04 243.21,96.35 249.02,97.87 254.82,97.76 260.63,94.75 266.44,94.85 272.25,93.55 278.06,90.25 283.86,88.54 289.67,86.04 295.48,83.38 301.29,79.39 307.10,73.63 312.91,67.34 318.71,60.65 324.52,60.65 330.33,59.27 336.14,57.22 341.95,55.28 347.75,53.65 353.56,49.56 359.37,49.74 365.18,50.88 370.99,48.71 376.80,46.46 382.60,45.86 388.41,44.62 394.22,43.74 400.03,44.18 405.84,48.29 411.64,47.90 417.45,47.92 423.26,49.18 429.07,49.65 434.88,50.74 440.69,49.98 446.49,49.91 452.30,50.16 458.11,50.52 463.92,51.30 469.73,53.32 475.54,49.59 481.34,47.57 ' style='stroke-width: 2.13; stroke: #666666; stroke-linecap: butt;' />
+<polyline points='63.15,69.25 68.96,73.83 74.77,69.66 80.58,64.59 86.39,71.20 92.19,65.70 98.00,62.12 103.81,61.30 109.62,58.02 115.43,60.46 121.24,58.39 127.04,53.49 132.85,56.80 138.66,60.11 144.47,57.87 150.28,51.53 156.08,57.83 161.89,57.91 167.70,57.83 173.51,53.62 179.32,55.80 185.13,52.29 190.93,50.47 196.74,46.63 202.55,42.91 208.36,43.74 214.17,44.79 219.97,43.35 225.78,46.80 231.59,41.39 237.40,43.02 243.21,43.31 249.02,48.75 254.82,44.52 260.63,40.28 266.44,39.90 272.25,39.14 278.06,39.48 283.86,40.57 289.67,43.72 295.48,46.28 301.29,47.33 307.10,43.79 312.91,40.65 318.71,37.64 324.52,40.99 330.33,42.77 336.14,39.60 341.95,38.89 347.75,40.63 353.56,40.18 359.37,45.11 365.18,50.35 370.99,50.83 376.80,52.01 382.60,52.76 388.41,53.59 394.22,56.11 400.03,56.72 405.84,64.91 411.64,65.94 417.45,68.28 423.26,70.46 429.07,71.90 434.88,74.99 440.69,77.36 446.49,81.46 452.30,82.92 458.11,87.11 463.92,90.66 469.73,99.60 475.54,97.87 481.34,97.06 ' style='stroke-width: 2.13; stroke: #B22222; stroke-linecap: butt;' />
+<text x='487.15' y='101.00' style='font-size: 11.00px;fill: #B22222; font-family: "Arial";' textLength='78.88px' lengthAdjust='spacingAndGlyphs'>My six countries</text>
+<text x='487.15' y='51.50' style='font-size: 11.00px;fill: #666666; font-family: "Arial";' textLength='81.38px' lengthAdjust='spacingAndGlyphs'>All 141 countries</text>
+</g>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzOTYuMDA=)'>
+<text x='30.63' y='352.13' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='12.22px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='30.63' y='233.50' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='12.22px' lengthAdjust='spacingAndGlyphs'>0.5</text>
+<text x='30.63' y='114.88' text-anchor='end' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='12.22px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<text x='63.15' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>1950</text>
+<text x='121.24' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>1960</text>
+<text x='179.32' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>1970</text>
+<text x='237.40' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>1980</text>
+<text x='295.48' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>1990</text>
+<text x='353.56' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>2000</text>
+<text x='411.64' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>2010</text>
+<text x='469.73' y='375.77' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arial";' textLength='19.56px' lengthAdjust='spacingAndGlyphs'>2020</text>
+<text transform='translate(13.36,193.31) rotate(-90)' text-anchor='middle' style='font-size: 11.00px; font-family: "Arial";' textLength='199.92px' lengthAdjust='spacingAndGlyphs'>Standard deviation of log GDP per capita</text>
+<text x='339.04' y='14.08' text-anchor='middle' style='font-size: 12.00px; font-weight: bold; font-family: "Arial";' textLength='703.94px' lengthAdjust='spacingAndGlyphs'>My six countries ended less spread out than in 1950 (SD 1.18 to 1.06) while the world became more spread out (0.94 to 1.27)</text>
+<text x='35.56' y='388.84' style='font-size: 8.00px; font-family: "Arial";' textLength='405.53px' lengthAdjust='spacingAndGlyphs'>Source: Maddison Project Database 2023. Sample standard deviation (R's sd, n - 1) across countries in each year.</text>
+</g>
+</g>
+</svg>
